@@ -10,8 +10,8 @@ Project, Bug and Blueprint will be 3 potential domain objects for this that will
 **2. DO-to-DO interaction**   
 A bug or a blueprint will be mapped to a project. Also, a bug may be mapped to a blueprint as it occurred with the new specification.   
 
-**3. User-to-DO**   
+**3. User-to-DO interaction**   
 Project Owner can create a project and assign developers to it. Developers working on the assigned projects can update on the bugs and specifications here. This information will be available to the users to learn about different bugs or specs. Users and developers can create a new bug or blueprint, comment on the existing ones or follow one for updates.   
 
-**4. User-to-user**   
+**4. User-to-user interaction**   
 Apart from bug or blueprint, a user can follow a user or developer to receive the notification on any updates made by them. This notification could also be more specific like from a specific developer or a bug on a specific project. The users can also interact with other users or developers over a messaging system, participate in online meetings and get the chat logs at later point in time.
