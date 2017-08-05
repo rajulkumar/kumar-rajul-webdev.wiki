@@ -1,6 +1,6 @@
 The POC of the project covers the search functionality using the GitHub API for searching the issues in a specific repository.
 
-Use the below url to reach the search page.
+Use the below url to reach the search page.   
 https://kumar-rajul-webdev.herokuapp.com/project/index.html
 
 There provide the required details to find an issue in a project in a specified repository.
