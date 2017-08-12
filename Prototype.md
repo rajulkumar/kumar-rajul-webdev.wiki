@@ -1,6 +1,8 @@
 Use the below url to reach the search page.   
 https://kumar-rajul-webdev.herokuapp.com/project/index.html
 
+The prototype includes the initial registration and login to the portal where a user can search for a user or an issue. Going to the respective details page, a user can either follow them and receive notifications for any further updates on them.
+
 **User to user interaction**
 1) Search for a user here by selecting that you are looking for a user.
 2) Click on the user to find the details of the user.
