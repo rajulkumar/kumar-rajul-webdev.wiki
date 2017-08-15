@@ -6,10 +6,13 @@ The prototype includes the initial registration and login to the portal where a 
 **User to user interaction**
 1) Search for a user here by selecting that you are looking for a user.
 2) Click on the user to find the details of the user.
-3) Click follow to follow a specific user and get that user in the list of following on your profile page.
+3) Click follow to follow a specific user.
+4) Search for the same user and you will find your userID in the details of that user.
 
 **User to domain interaction**
-1) Search for an issue using the search page.
-2) You may provide a comment on the specific issue.
-3) This will be visible to all the users that view this issue.
-   Users following this issue will get a notification of the comment on their page(work in progress)
+1) Login as a user(as of now, later will work only for admin)
+2) Click on register project.
+3) Provide the details on the page.
+Provide the username of a registered user as the owner.
+4) Click register.
+5) Project list with all the projects including the newly created project is displayed.
